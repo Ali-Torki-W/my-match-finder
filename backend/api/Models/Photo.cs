@@ -1,6 +1,8 @@
-public class Photo
-{
-    public string Url165 { get; set; } = string.Empty;
-    public string Url256 { get; set; } = string.Empty;
-    public string UrlEnlarged { get; set; } = string.Empty;
-}
+namespace api.Models;
+
+public record Photo(
+    string Url_165, // navbar 165 * 165 10kB
+    string Url_256, // card / thumbnail 17kB
+    string Url_enlarged, // enlarged photo up to ~300kb
+    bool IsMain // profile => true ELSE => false
+);

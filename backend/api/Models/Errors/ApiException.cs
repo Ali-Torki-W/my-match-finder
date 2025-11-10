@@ -1,4 +1,4 @@
-namespace api.Models.Exceptions;
+namespace api.Models.Errors;
 
 public class ApiException
 {
