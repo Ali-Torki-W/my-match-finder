@@ -1,8 +1,11 @@
 using api.Controllers.Helpers;
+using api.DTOs;
 using api.Extensions;
 using api.Interfaces;
 using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Mvc;
+using MongoDB.Driver;
 
 namespace api.Controllers;
 
